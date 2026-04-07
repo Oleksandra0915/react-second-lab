@@ -1,10 +1,8 @@
 import Card from "../Card/Card";
-import "./CardList.css";
 
 function CardList({cards}){
-
   return(
-    <div className="card-list">
+    <div className="flex flex-wrap gap-6 justify-center mt-6">
       {cards.map((card)=>(
         <Card
           key={card.id}
